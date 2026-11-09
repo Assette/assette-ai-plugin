@@ -84,7 +84,7 @@ plugin-marketplace location) holds:
 | `<plugin>/shim/.venv/` | Python venv used **only by the Smart Page fabricator skill** for the pptx-helper scripts. Created on first `mcp__assette__bootstrap` call from the fabricator skill. Not needed for sign-in or any of the 19 `mcp__assette__*` upstream tools. |
 | `<plugin>/shim/assette_mcp_shim/scripts/` | The five fabricator helper scripts (Python). |
 | `<plugin>/skills/assette-plugin/` | This skill — the ONLY skill shipped in the plugin. |
-| `<plugin>/skills/<other>/` | The seventeen server-delivered skills (eleven author-facing + six deck-analysis / implementation), **downloaded on demand** by Initialize / Update (not shipped). Extracted here by `get_skill` so Claude Code auto-discovers them next session. |
+| `<plugin>/skills/<other>/` | The thirty-one server-delivered skills (twenty-five author-facing + six deck-analysis / implementation), **downloaded on demand** by Initialize / Update (not shipped). Extracted here by `get_skill` so Claude Code auto-discovers them next session. |
 
 `shim_status` reports the resolved values of all of these paths so you
 can confirm where the shim is reading from before mutating anything.
@@ -164,7 +164,7 @@ truth for the wipe.
 Only **this** skill (`assette-plugin`) ships inside the installed plugin. Every
 other skill is server-delivered, in two groups:
 
-The eleven **author-facing** skills —
+The twenty-five **author-facing** skills —
 
 - `assette-general`
 - `assette-block-author`
@@ -174,9 +174,23 @@ The eleven **author-facing** skills —
 - `assette-xlsx-authoring`
 - `assette-docx-authoring`
 - `assette-data-doc-authoring`
+- `assette-smart-doc-authoring`
 - `assette-content-plan-management`
 - `assette-commentary-implementation`
 - `assette-web-shell-authoring`
+- `assette-admin`
+- `visualize`
+- `assette-plugin-fixes`
+- `assette-smart-page-library`
+- `assette-fixed-content-urls`
+- `assette-workflow-management`
+- `assette-world-views`
+- `assette-factdb`
+- `assette-factdb-data-blocks`
+- `assette-factdb-extraction`
+- `assette-factdb-answer-blocks`
+- `assette-factdb-forms`
+- `assette-factdb-question-bank`
 
 — expose Assette internals; the six **deck-analysis / implementation** skills —
 
@@ -190,7 +204,7 @@ The eleven **author-facing** skills —
 — are the rubrics behind the `/analyze-deck` → `/propose-build` pipeline
 commands (which DO ship in the plugin) and are versioned server-side so updates
 reach authors without a plugin reinstall. Neither group is shipped in the
-public plugin. All seventeen live inside the hosted, B2C-gated MCP server and
+public plugin. All thirty-one live inside the hosted, B2C-gated MCP server and
 are **downloaded on demand** by the *Initialize* / *Update* operations below,
 into the installed plugin's own `skills/` directory, only after the user has
 signed in. (Consequence: the deck-analysis pipeline commands need a completed

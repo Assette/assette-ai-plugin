@@ -29,8 +29,8 @@
   "plugins": [
     {
       "name": "assette",
-      "description": "Assette implementation toolkit for Assette client firms. Bundles a Node.js MCP shim that proxies the hosted Assette server, the assette-plugin config/lifecycle skill, and the deck-analysis / implementation-pipeline commands, agents and tools; the author-facing skills (pptx, xlsx, docx, data-doc, block, data-object, classification, plus general orientation) and the deck-analysis skills are downloaded from the hosted server after B2C sign-in ('initialize assette' / 'update assette'). The fabricator skills still spawn Python on-demand (python-pptx / openpyxl / python-docx).",
-      "version": "0.19.20",
+      "description": "Work with Assette directly from Claude: build and update Smart Pages in PowerPoint, Excel and Word, set up the data behind them, manage commentary and content plans, and turn your existing client reports into Assette templates. Sign in with your Assette account and say 'initialize assette' to get started.",
+      "version": "0.23.2",
       "category": "development",
       "source": {
         "source": "url",

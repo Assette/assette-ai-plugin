@@ -97,6 +97,11 @@ The default workspace is **`./workspace/`**; accept an optional argument.
   `Source_*` blocks are parameterless; if one demands parameters, record
   `execution-failed` and tell the implementer to inspect the block via
   `mcp__assette__get_block` and re-run once understood.
+- **403 from `execute_data_block`** → the signed-in user lacks the Developer Tools
+  task `TestBlock`, which direct block execution requires (it bypasses the
+  attribute-based data permissions). Stop — do not record the datasets as
+  `execution-failed` gaps; tell the implementer to re-run as a user with
+  data-block developer rights. A **502** means the task could not be verified.
 - **Empty is not failure** — a dataset that executes but returns zero rows is a
   legitimate finding (`empty`) and appears in the client report as a gap.
 

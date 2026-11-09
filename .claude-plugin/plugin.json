@@ -1,7 +1,7 @@
 {
   "name": "assette",
-  "version": "0.19.20",
-  "description": "Assette Implementation — Node.js MCP shim + the plugin-config skill + the deck-analysis / implementation-pipeline commands, agents and tools. The author-facing skills (PowerPoint / Excel / Word smart-page fabricators, Data Doc author, block author, data-object author, content classification, plus general orientation) and the deck-analysis / implementation skills are delivered by the hosted server after sign-in via 'initialize assette' / 'update assette'.",
+  "version": "0.23.2",
+  "description": "Work with Assette directly from Claude. Create and update Smart Pages in PowerPoint, Excel and Word, set up the data that fills them, manage commentary and content plans, and turn your existing factsheets, pitchbooks and client reports into ready-to-use Assette templates. To get started, sign in with your Assette account and say 'initialize assette'. Say 'update assette' at any time to get the latest features.",
   "author": {
     "name": "Assette"
   },
