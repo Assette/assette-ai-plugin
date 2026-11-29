@@ -2,7 +2,7 @@
 name: update-skills
 description: >-
   Download and install every server-delivered Assette skill the hosted MCP server currently
-  offers — the twenty-five author-facing skills plus the six deck-analysis / implementation rubrics —
+  offers — the twenty-six author-facing skills plus the six deck-analysis / implementation rubrics —
   into the installed plugin's skills directory, removing any skill the server has retired and
   rewriting the local skills.json manifest. Run this after EVERY plugin upgrade: the skills
   install into a version-specific directory, so a freshly upgraded plugin has none of them until
@@ -68,7 +68,7 @@ Work through these in order. Report at the end, not step by step.
    **The manifest is not evidence that a skill is present.** It lives in the version-independent
    runtime root while skills install under the version-specific
    `…/plugins/cache/<marketplace>/assette/<version>/skills/`, so after a plugin upgrade it
-   cheerfully claims all thirty-one are current while the directory holds only `assette-plugin`.
+   cheerfully claims all thirty-two are current while the directory holds only `assette-plugin`.
    Both inputs are required, and **disk wins**.
 
 4. **Fetch the catalog** with `mcp__assette__get_skill_versions`. A non-200 `statusCode` means

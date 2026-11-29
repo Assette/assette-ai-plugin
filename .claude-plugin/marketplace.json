@@ -30,7 +30,7 @@
     {
       "name": "assette",
       "description": "Work with Assette directly from Claude: build and update Smart Pages in PowerPoint, Excel and Word, set up the data behind them, manage commentary and content plans, and turn your existing client reports into Assette templates. Sign in with your Assette account and say 'initialize assette' to get started.",
-      "version": "0.23.2",
+      "version": "0.28.0",
       "category": "development",
       "source": {
         "source": "url",
